@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fake News Credibility Scorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Fake News Credibility Scorer</h1>
+      <p>AI-powered analysis using BERT and linguistic signals</p>
+    </header>
+
+    <main>
+      <form id="newsForm">
+        <div class="input-group">
+          <label for="url">News Article URL</label>
+          <input type="url" id="url" placeholder="https://example.com/article" />
+        </div>
+
+        <div class="separator"><span>OR</span></div>
+
+        <div class="input-group">
+          <label for="text">Paste Full Article Text</label>
+          <textarea id="text" rows="10" placeholder="Paste news content here..."></textarea>
+        </div>
+
+        <button type="submit" id="submitBtn">
+          <span id="btnText">Analyze Credibility</span>
+          <span id="loading" class="hidden">Analyzing...</span>
+        </button>
+      </form>
+
+      <div id="result" class="result hidden"></div>
+    </main>
+
+    <footer>
+      <p>Powered by BERT NLP • Results are estimates • Always verify with multiple sources</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
